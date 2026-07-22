@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "466253642345",
+    "project_id": "subscriptiontrimmer",
+    "storage_bucket": "subscriptiontrimmer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466253642345:android:5b7bacd77e2b2f440f40f8",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1KMBP2LIGRcJHuVW4hzf_J_LMZ4gGTHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
